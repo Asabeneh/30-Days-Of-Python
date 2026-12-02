@@ -217,13 +217,15 @@ In addition to the above comparison operator Python uses:
 - _not in_: Returns True if the queried list doesn't have a certain item(x not in y)
 
 ```py
-print('1 is 1', 1 is 1)                   # True - because the data values are the same
-print('1 is not 2', 1 is not 2)           # True - because 1 is not 2
+x = [1, 2, 3]
+y = [1, 2, 3]
+z = x
+print('x is z', x is z)                   # True - x and z refer to the same list object
+print('x is not y', x is not y)           # True - x == y, but they are two different objects
 print('A in Asabeneh', 'A' in 'Asabeneh') # True - A found in the string
 print('B not in Asabeneh', 'B' in 'Asabeneh') # False - there is no uppercase B
 print('coding' in 'coding for all') # True - because coding for all has the word coding
 print('a in an:', 'a' in 'an')      # True
-print('4 is 2 ** 2:', 4 is 2 ** 2)   # True
 ```
 
 ### Logical Operators
@@ -276,7 +278,7 @@ The perimeter of the triangle is 12
 6. Get length and width of a rectangle using prompt. Calculate its area (area = length x width) and perimeter (perimeter = 2 x (length + width))
 7. Get radius of a circle using prompt. Calculate the area (area = pi x r x r) and circumference (c = 2 x pi x r) where pi = 3.14.
 8. Calculate the slope, x-intercept and y-intercept of y = 2x -2
-9. Slope is (m = y2-y1/x2-x1). Find the slope and [Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance#:~:text=In%20mathematics%2C%20the%20Euclidean%20distance,being%20called%20the%20Pythagorean%20distance.) between point (2, 2) and point (6,10) 
+9. Slope is (m = (y2 - y1) / (x2 - x1)). Find the slope and [Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance#:~:text=In%20mathematics%2C%20the%20Euclidean%20distance,being%20called%20the%20Pythagorean%20distance.) between point (2, 2) and point (6,10) 
 10. Compare the slopes in tasks 8 and 9.
 11. Calculate the value of y (y = x^2 + 6x + 9). Try to use different x values and figure out at what x value y is going to be 0.
 12. Find the length of 'python' and 'dragon' and make a falsy comparison statement.
@@ -296,7 +298,7 @@ Enter rate per hour: 28
 Your weekly earning is 1120
 ```
 
-22. Write a script that prompts the user to enter number of years. Calculate the number of seconds a person can live. Assume a person can live hundred years
+22. Write a script that prompts the user to enter number of years. Calculate the number of seconds a person can live. Assume a person can live hundred years and a year has 365 days
 
 ```py
 Enter number of years you have lived: 100

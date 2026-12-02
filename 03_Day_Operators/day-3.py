@@ -106,15 +106,16 @@ print('True and True: ', True and True)
 print('True or False:', True or False)
 
 # Another way comparison
-# True - because the data values are the same
-print('1 is 1', 1 is 1)
-print('1 is not 2', 1 is not 2)           # True - because 1 is not 2
+x = [1, 2, 3]
+y = [1, 2, 3]
+z = x
+print('x is z', x is z)                   # True - x and z refer to the same list object
+print('x is not y', x is not y)           # True - x == y, but they are two different objects
 print('A in Asabeneh', 'A' in 'Asabeneh')  # True - A found in the string
 print('B in Asabeneh', 'B' in 'Asabeneh')  # False -there is no uppercase B
 # True - because coding for all has the word coding
 print('coding' in 'coding for all')
 print('a in an:', 'a' in 'an')      # True
-print('4 is 2 ** 2:', 4 is 2 ** 2)   # True
 
 print(3 > 2 and 4 > 3)  # True - because both statements are true
 print(3 > 2 and 4 < 3)  # False - because the second statement is false
