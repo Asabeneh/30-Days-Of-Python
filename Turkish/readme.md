@@ -3,7 +3,7 @@
 |# Gün | Konular                                                   |
 |------|:---------------------------------------------------------:|
 | 01  |  [Giriş](./readme.md)|
-| 02  |  [Değişkenler, Yerleşik Fonksiyonlar](./02_variables_builtin_functions_tr.md)|
+| 02  |  [Değişkenler, Yerleşik Fonksiyonlar](./02_Day_Variables_builtin_functions/02_variables_builtin_functions.md)|
 | 03  |  [Operatörler](./03_operators_tr.md)|
 | 04  |  [Karakter Dizileri (Strings)](./04_strings_tr.md)|
 | 05  |  [Listeler (Lists)](./05_lists_tr.md)|
@@ -63,7 +63,7 @@ Küçük veya büyük her katkı büyük bir fark yaratır. Desteğiniz için te
 
   <sub>Yazar / Author:
   <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-  Türkçe Çeviri: <a href="https://github.com/UmutSimsek22" target="_blank">Umut Şimşek</a><br>
+  Türkçe Çeviri: <a href="https://github.com/UmutSimsek22" target="_blank">Umut Şimşek</a> & <a href="https://github.com/sumeyy-max" target="_blank">Sümeyye Kaya</a><br>
   <small> İkinci Baskı: Temmuz 2021</small>
   </sub>
 </div>
@@ -84,7 +84,7 @@ RU [Russian](../Russian/readme.md)
 🇹🇷 [Turkish](./readme.md)
 
 
-[2. Gün >>](./02_variables_builtin_functions_tr.md)
+[2. Gün >>](./02_Day_Variables_builtin_functions/02_variables_builtin_functions.md)
 
 ![30DaysOfPython](../images/30DaysOfPython_banner3@2x.png)
 
@@ -483,4 +483,4 @@ Python dosyasını çalıştırmak için aşağıdaki görseli inceleyin. Dosyay
 
 🎉 TEBRİKLER! 🎉
 
-[2. Gün >>](./02_variables_builtin_functions_tr.md)
+[2. Gün >>](./02_Day_Variables_builtin_functions/02_variables_builtin_functions.md)
