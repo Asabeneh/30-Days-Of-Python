@@ -1,7 +1,13 @@
 #Day 3 Exercises
+import math
 
+# 1. Declare your age as integer variable
 age = 29
+
+# 2. Declare your height as a float variable
 height = 1.72
+
+# 3. Declare a variable that store a complex number
 complex_num = 4 - 4j
 
 print(complex_num)
@@ -10,9 +16,9 @@ print(type(complex_num))
 
 #4. Write a script that prompts the user to enter base and height of the triangle and calculate an area of this triangle (area = 0.5 x b x h).
 base = float(input("Enter base of triangle: "))
-height = float(input("Enter height of triangle: "))
+triangle_height = float(input("Enter height of triangle: "))
 
-area_of_triangle = 0.5 * base * height
+area_of_triangle = 0.5 * base * triangle_height
 print("Area of triangle:", area_of_triangle)
 
 #5. Write a script that prompts the user to enter side a, side b, and side c of the triangle. Calculate the perimeter of the triangle (perimeter = a + b + c).
@@ -34,7 +40,7 @@ print("Perimeter of Rectangle: ", perimeter_of_rectangle)
 print("Area of Rectangle: ", area_of_rectangle)
 
 #7. Get radius of a circle using prompt. Calculate the area (area = pi x r x r) and circumference (c = 2 x pi x r) where pi = 3.14.
-radius = float(input("Enter radius of circle"))
+radius = float(input("Enter radius of circle: "))
 pi = 3.14
 area = pi * (radius **2)
 circumference = 2 * pi * radius
@@ -45,14 +51,13 @@ print(circumference)
 #8 Calculate the slope, x-intercept and y-intercept of y = 2x -2
 #y=mx+b
 
-y_value = float(input('input y value'))
-x_value = float(input('input x value'))
 m_value = 2
 b_value = -2
 
-
-x_intercept = y_value / (m_value*x_value)+b_value
-y_intercept = (m_value*x_value)+b_value
+# x-intercept: set y = 0 -> 0 = mx + b -> x = -b / m
+x_intercept = (0 - b_value) / m_value
+# y-intercept: set x = 0 -> y = m*0 + b -> y = b
+y_intercept = (m_value * 0) + b_value
 print('slope is: ', m_value)
 print('x intercept: ', x_intercept)
 print('y intercept: ', y_intercept)
@@ -62,12 +67,14 @@ point_1 = (2,2)
 point_2 = (6,10)
 
 slope_of_two_points = (point_2[1] -point_1[1]) / (point_2[0] -point_1[0])
+dist_between_points = math.dist(point_1, point_2)
 
 print('slope of two points: ',slope_of_two_points)
+print('distance between points: ',dist_between_points)
 
 # 10. Compare the slopes in tasks 8 and 9.
 
-print('is slope one and slope two the same',m_value is slope_of_two_points)
+print('is slope one and slope two the same',m_value == slope_of_two_points)
 
 # 11. Calculate the value of y (y = x^2 + 6x + 9). Try to use different x values and figure out at what x value y is going to be 0.
 
@@ -77,10 +84,12 @@ x_val = float(input('enter x val: '))
 
 value_of_y = (x_val**2+(6*x_val)+9)
 print(value_of_y)
+# y is 0 when x = -3, because x^2 + 6x + 9 = (x + 3)^2
 
 
 # 12. Find the length of 'python' and 'dragon' and make a falsy comparison statement.
-print('length of python and dragon is the same: ',len('python') is len ('dragon'))
+# Both have 6 letters, so checking that the lengths differ gives False
+print('length of python and dragon is different: ', len('python') != len('dragon'))
 
 
 # 13. Use _and_ operator to check if 'on' is found in both 'python' and 'dragon'
@@ -88,7 +97,7 @@ print('is on in both python and dragon', ('on' in 'python') and ('on'in'dragon')
 
 
 # 14. _I hope this course is not full of jargon_. Use _in_ operator to check if _jargon_ is in the sentence.
-print('is _jargon_ present in sentence', '_jargon_' in '_I hope this course is not full of jargon_')
+print('is jargon present in sentence', 'jargon' in 'I hope this course is not full of jargon')
 
 
 
@@ -98,7 +107,7 @@ print('no "on" in dragon and python',('on'not in 'dragon')and('on' not in 'pytho
 
 
 # 16. Find the length of the text _python_ and convert the value to float and convert it to string
-py_length = len('_python_')
+py_length = len('python')
 float_py_len =float(py_length)
 string_py_len = str(float_py_len)
 print(string_py_len)
@@ -118,8 +127,9 @@ print('is floor div of 7 //3 equal to int converted 2.7', floor_div == int(2.7))
 print(type('10') is type(10))
 
 # 20. Check if int('9.8') is equal to 10
-print(int('9.8') == 10)
-#raises value error as 9.8 is a float not an int and cannot be compared to 10
+# int('9.8') on its own raises ValueError, because int() can't parse a decimal string.
+# Converting to float first works: int(9.8) truncates to 9, so this prints False.
+print(int(float('9.8')) == 10)
 
 # 21. Write a script that prompts the user to enter hours and rate per hour. Calculate pay of the person?
 
@@ -132,7 +142,7 @@ print('your weekly rate is:', total_pay)
 
 # 22. Write a script that prompts the user to enter number of years. Calculate the number of seconds a person can live. Assume a person can live hundred years
 
-no_of_years = int('100')
+no_of_years = int(input('enter number of years you have lived: '))
 
 
 no_of_years_in_seconds = no_of_years*365*24*60*60
