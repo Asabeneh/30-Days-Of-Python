@@ -51,8 +51,8 @@ There are four collection data types in Python :
 
 - List: is a collection which is ordered and changeable(modifiable). Allows duplicate members.
 - Tuple: is a collection which is ordered and unchangeable or unmodifiable(immutable). Allows duplicate members.
-- Set: is a collection which is unordered, un-indexed and unmodifiable, but we can add new items to the set. Duplicate members are not allowed.
-- Dictionary: is a collection which is unordered, changeable(modifiable) and indexed. No duplicate members.
+- Set: is a collection which is unordered and un-indexed. Its items cannot be changed in place, but we can add and remove items. Duplicate members are not allowed.
+- Dictionary: is a collection which is ordered (it keeps insertion order since Python 3.7), changeable(modifiable) and indexed by keys. No duplicate keys.
 
 A list is collection of different data types which is ordered and modifiable(mutable). A list can be empty or it may have different data type items.
 
@@ -200,7 +200,7 @@ print(es)
 
 ### Slicing Items from a List
 
-- Positive Indexing: We can specify a range of positive indexes by specifying the start, end and step, the return value will be a new list. (default values for start = 0, end = len(lst) - 1 (last item), step = 1)
+- Positive Indexing: We can specify a range of positive indexes by specifying the start, end and step, the return value will be a new list. (default values for start = 0, end = len(lst) (the end index is not included, so the last item is still included), step = 1)
 
 ```py
 fruits = ['banana', 'orange', 'mango', 'lemon']
@@ -209,7 +209,7 @@ all_fruits = fruits[0:4] # it returns all the fruits
 all_fruits = fruits[0:] # if we don't set where to stop it takes all the rest
 orange_and_mango = fruits[1:3] # it does not include the first index
 orange_mango_lemon = fruits[1:]
-orange_and_lemon = fruits[::2] # here we used a 3rd argument, step. It will take every 2cnd item - ['banana', 'mango']
+banana_and_mango = fruits[::2] # here we used a 3rd argument, step. It will take every 2cnd item - ['banana', 'mango']
 ```
 
 - Negative Indexing: We can specify a range of negative indexes by specifying the start, end and step, the return value will be a new list.
