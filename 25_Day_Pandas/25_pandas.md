@@ -768,9 +768,9 @@ print(df)
   </tbody>
 </table>
 
-As you can see in the DataFrame above, we did add new columns, Weight and Height. Let's add one additional column called BMI(Body Mass Index) by calculating their BMI using thier mass and height. BMI is mass divided by height squared (in meters) - Weight/Height * Height.
+As you can see in the DataFrame above, we did add new columns, Weight and Height. Let's add one additional column called BMI(Body Mass Index) by calculating their BMI using their mass and height. BMI is mass divided by height squared (in meters) - Weight/Height * Height.
 
-As you can see, the height is in centimeters, so we shoud change it to meters. Let's modify the height row.
+As you can see, the height is in centimeters, so we should change it to meters. Let's modify the height row.
 
 ### Modifying column values
 
