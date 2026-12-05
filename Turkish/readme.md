@@ -5,7 +5,7 @@
 | 01  |  [Giriş](./readme.md)|
 | 02  |  [Değişkenler, Yerleşik Fonksiyonlar](./02_Day_Variables_builtin_functions/02_variables_builtin_functions.md)|
 | 03  |  [Operatörler](./03_Day_Operators/03_operators.md)|
-| 04  |  [Karakter Dizileri (Strings)](./04_strings_tr.md)|
+| 04  |  [Karakter Dizileri (Strings)](./04_Day_Strings/04_strings.md)|
 | 05  |  [Listeler (Lists)](./05_lists_tr.md)|
 | 06  |  [Demetler (Tuples)](./06_tuples_tr.md)|
 | 07  |  [Kümeler (Sets)](./07_sets_tr.md)|
