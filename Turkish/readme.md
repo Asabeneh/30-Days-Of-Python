@@ -11,27 +11,27 @@
 | 07  |  [Kümeler (Sets)](./07_Day_Sets/07_sets.md)|
 | 08  |  [Sözlükler (Dictionaries)](./08_Day_Dictionaries/08_dictionaries.md)|
 | 09  |  [Koşullu İfadeler (Conditionals)](./09_Day_Conditionals/09_conditionals.md)|
-| 10  |  [Döngüler (Loops)](./10_loops_tr.md)|
-| 11  |  [Fonksiyonlar (Functions)](./11_functions_tr.md)|
-| 12  |  [Modüller (Modules)](./12_modules_tr.md)|
-| 13  |  [Liste Üreteçleri (List Comprehension)](./13_list_comprehension_tr.md)|
-| 14  |  [Üst Düzey Fonksiyonlar (Higher Order Functions)](./14_higher_order_functions_tr.md)|
-| 15  |  [Python Hata Türleri](./15_python_type_errors_tr.md)|
-| 16  |  [Python Tarih ve Saat (Datetime)](./16_python_datetime_tr.md)|
-| 17  |  [İstisna Yönetimi (Exception Handling)](./17_exception_handling_tr.md)|
-| 18  |  [Düzenli İfadeler (Regular Expressions)](./18_regular_expressions_tr.md)|
-| 19  |  [Dosya İşlemleri (File Handling)](./19_file_handling_tr.md)|
-| 20  |  [Python Paket Yöneticisi (PIP)](./20_python_package_manager_tr.md)|
-| 21  |  [Sınıflar ve Nesneler (Classes and Objects)](./21_classes_and_objects_tr.md)|
-| 22  |  [Web Kazıma (Web Scraping)](./22_web_scraping_tr.md)|
-| 23  |  [Sanal Ortam (Virtual Environment)](./23_virtual_environment_tr.md)|
-| 24  |  [İstatistik (Statistics)](./24_statistics_tr.md)|
-| 25  |  [Pandas](./25_pandas_tr.md)|
-| 26  |  [Python ile Web](./26_python_web_tr.md)|
-| 27  |  [Python ve MongoDB](./27_python_with_mongodb_tr.md)|
-| 28  |  [API](./28_API_tr.md)|
-| 29  |  [API Oluşturma](./29_building_API_tr.md)|
-| 30  |  [Sonuç ve Kapanış](./30_conclusions_tr.md)|
+| 10  |  [Döngüler (Loops)](./10_Day_Loops/10_loops.md)|
+| 11  |  [Fonksiyonlar (Functions)](./11_Day_Functions/11_functions.md)|
+| 12  |  [Modüller (Modules)](./12_Day_Modules/12_modules.md)|
+| 13  |  [Liste Üreteçleri (List Comprehension)](./13_Day_List_comprehension/13_list_comprehension.md)|
+| 14  |  [Üst Düzey Fonksiyonlar (Higher Order Functions)](./14_Day_Higher_order_functions/14_higher_order_functions.md)|
+| 15  |  [Python Hata Türleri](./15_Day_Python_type_errors/15_python_type_errors.md)|
+| 16  |  [Python Tarih ve Saat (Datetime)](./16_Day_Python_date_time/16_python_datetime.md)|
+| 17  |  [İstisna Yönetimi (Exception Handling)](./17_Day_Exception_handling/17_exception_handling.md)|
+| 18  |  [Düzenli İfadeler (Regular Expressions)](./18_Day_Regular_expressions/18_regular_expressions.md)|
+| 19  |  [Dosya İşlemleri (File Handling)](./19_Day_File_handling/19_file_handling.md)|
+| 20  |  [Python Paket Yöneticisi (PIP)](./20_Day_Python_package_manager/20_python_package_manager.md)|
+| 21  |  [Sınıflar ve Nesneler (Classes and Objects)](./21_Day_Classes_and_objects/21_classes_and_objects.md)|
+| 22  |  [Web Kazıma (Web Scraping)](./22_Day_Web_scraping/22_web_scraping.md)|
+| 23  |  [Sanal Ortam (Virtual Environment)](./23_Day_Virtual_environment/23_virtual_environment.md)|
+| 24  |  [İstatistik (Statistics)](./24_Day_Statistics/24_statistics.md)|
+| 25  |  [Pandas](./25_Day_Pandas/25_pandas.md)|
+| 26  |  [Python ile Web](./26_Day_Python_web/26_python_web.md)|
+| 27  |  [Python ve MongoDB](./27_Day_Python_with_mongodb/27_python_with_mongodb.md)|
+| 28  |  [API](./28_Day_API/28_API.md)|
+| 29  |  [API Oluşturma](./29_Day_Building_API/29_building_API.md)|
+| 30  |  [Sonuç ve Kapanış](./30_Day_Conclusions/30_conclusions.md)|
 
 
 <small>🧡🧡🧡 İYİ KODLAMALAR 🧡🧡🧡</small>
