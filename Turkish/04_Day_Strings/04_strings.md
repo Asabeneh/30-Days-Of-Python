@@ -27,7 +27,7 @@
     - [Karakter Dizisi Biçimlendirme (String Formatting)](#karakter-dizisi-biçimlendirme-string-formatting)
       - [Eski Stil Biçimlendirme (% Operatörü)](#eski-stil-biçimlendirme--operatörü)
       - [Yeni Stil Biçimlendirme (str.format)](#yeni-stil-biçimlendirme-strformat)
-      - [String İnterpolasyonu / f-Strings (Python 3.6+)](#string-interpolasyonu--f-strings-python-36)
+      - [String İnterpolasyonu / f-Strings (Python 3.6+)](#string-i̇nterpolasyonu--f-strings-python-36)
     - [Karakter Dizilerinin Karakter Dizilimi Olarak Kullanımı](#karakter-dizilerinin-karakter-dizilimi-olarak-kullanımı)
       - [Karakterleri Paketinden Çıkarma (Unpacking)](#karakterleri-paketinden-çıkarma-unpacking)
       - [Dizin (Index) ile Karakterlere Erişme](#dizin-index-ile-karakterlere-erişme)

@@ -20,8 +20,8 @@
 ![30DaysOfPython](../../images/30DaysOfPython_banner3@2x.png)
 
 - [📘 24. Gün](#-24-gün)
-  - [İstatistiksel Analiz İçin Python](#istatistiksel-analiz-için-python)
-  - [İstatistik](#istatistik)
+  - [İstatistiksel Analiz İçin Python](#i̇statistiksel-analiz-i̇çin-python)
+  - [İstatistik](#i̇statistik)
   - [Veri](#veri)
   - [Statistics Modülü](#statistics-modülü)
 - [NumPy](#numpy)
