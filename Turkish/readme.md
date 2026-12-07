@@ -7,10 +7,10 @@
 | 03  |  [Operatörler](./03_Day_Operators/03_operators.md)|
 | 04  |  [Karakter Dizileri (Strings)](./04_Day_Strings/04_strings.md)|
 | 05  |  [Listeler (Lists)](./05_Day_Lists/05_lists.md)|
-| 06  |  [Demetler (Tuples)](./06_tuples_tr.md)|
-| 07  |  [Kümeler (Sets)](./07_sets_tr.md)|
-| 08  |  [Sözlükler (Dictionaries)](./08_dictionaries_tr.md)|
-| 09  |  [Koşullu İfadeler (Conditionals)](./09_conditionals_tr.md)|
+| 06  |  [Demetler (Tuples)](./06_Day_Tuples/06_tuples.md)|
+| 07  |  [Kümeler (Sets)](./07_Day_Sets/07_sets.md)|
+| 08  |  [Sözlükler (Dictionaries)](./08_Day_Dictionaries/08_dictionaries.md)|
+| 09  |  [Koşullu İfadeler (Conditionals)](./09_Day_Conditionals/09_conditionals.md)|
 | 10  |  [Döngüler (Loops)](./10_loops_tr.md)|
 | 11  |  [Fonksiyonlar (Functions)](./11_functions_tr.md)|
 | 12  |  [Modüller (Modules)](./12_modules_tr.md)|
