@@ -36,9 +36,9 @@
 
 ## Tuples
 
-A tuple is a collection of different data types which is ordered and unchangeable (immutable). Tuples are written with round brackets, (). Once a tuple is created, we cannot change its values. We cannot use add, insert, remove methods in a tuple because it is not modifiable (mutable). Unlike list, tuple has few methods. Methods related to tuples:
+A tuple is a collection of different data types which is ordered and unchangeable (immutable). Tuples are written with round brackets, (). Once a tuple is created, we cannot change its values. We cannot use add, insert, remove methods in a tuple because it is not modifiable (immutable). Unlike list, tuple has only two methods, count() and index(). Tools related to tuples:
 
-- tuple(): to create an empty tuple
+- tuple(): a built-in function to create an empty tuple
 - count(): to count the number of a specified item in a tuple
 - index(): to find the index of a specified item in a tuple
 - `+` operator: to join two or more tuples and to create a new tuple
@@ -65,9 +65,23 @@ A tuple is a collection of different data types which is ordered and unchangeabl
   fruits = ('banana', 'orange', 'mango', 'lemon')
   ```
 
+- Tuple with one item: the comma makes a tuple, not the brackets, so one item needs a trailing comma
+  
+  ```py
+  # syntax
+  tpl = ('item1',)
+  ```
+
+  ```py
+  fruits = ('banana',)
+  print(type(fruits))   # <class 'tuple'>
+  fruit = ('banana')    # no comma, so this is just a string
+  print(type(fruit))    # <class 'str'>
+  ```
+
 ### Tuple length
 
-We use the _len()_ method to get the length of a tuple.
+We use the built-in _len()_ function to get the length of a tuple.
 
 ```py
 # syntax
@@ -231,13 +245,13 @@ del fruits
 2. Create a tuple containing names of your sisters and your brothers (imaginary siblings are fine)
 3. Join brothers and sisters tuples and assign it to siblings
 4. How many siblings do you have?
-5. Modify the siblings tuple and add the name of your father and mother and assign it to family_members
+5. Add the names of your father and mother to the siblings tuple to make a new tuple, and assign it to family_members
 
 ### Exercises: Level 2
 
 1. Unpack siblings and parents from family_members
 1. Create fruits, vegetables and animal products tuples. Join the three tuples and assign it to a variable called food_stuff_tp.
-1. Change the about food_stuff_tp  tuple to a food_stuff_lt list
+1. Change the above food_stuff_tp tuple to a food_stuff_lt list
 1. Slice out the middle item or items from the food_stuff_tp tuple or food_stuff_lt list.
 1. Slice out the first three items and the last three items from food_stuff_lt list
 1. Delete the food_stuff_tp tuple completely
