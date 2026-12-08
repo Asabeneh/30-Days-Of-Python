@@ -1,17 +1,14 @@
-{% extends 'layout.html' %}
-{% block content %}
+{% extends 'layout.html' %} {% block content %}
 <div class="container">
-    <h1>Text Analyzer</h1>
-    <form action="http://localhost:5000/post" method="POST">
-        <div>
-            <textarea rows='25' name="content" autofocus></textarea>
-        </div>
-        <div>
-            <input type='submit' class="btn" value="Process Text" />
-        </div>
-
-
-    </form>
+  <h1>Text Analyzer</h1>
+  <form action="{{ url_for('post') }}" method="POST">
+    <div>
+      <textarea rows="25" name="content" autofocus></textarea>
+    </div>
+    <div>
+      <input type="submit" class="btn" value="Process Text" />
+    </div>
+  </form>
 </div>
 
 {% endblock %}
