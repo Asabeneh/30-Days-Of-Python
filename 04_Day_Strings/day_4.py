@@ -74,7 +74,8 @@ print(last_three)   # hon
 
 # Skipping character while splitting Python strings
 language = 'Python'
-pto = language[0:6:2]
+pto = language[0:6:2]   # [start:stop:step]
+# Start at index 0, stop before index 6, and skip every 2nd character.
 print(pto)  # pto
 
 # Escape sequence
