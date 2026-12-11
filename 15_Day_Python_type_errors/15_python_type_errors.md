@@ -284,7 +284,7 @@ Error removed and we got the result we expected.
 
 ### ImportError
 
-**Example 1: TypeError**
+**Example 1: ImportError**
 
 ```py
 asabeneh@Asabeneh:~$ python
