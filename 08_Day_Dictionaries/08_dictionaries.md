@@ -179,8 +179,9 @@ person = {
         'zipcode':'02210'
         }
 }
-person['job_title'] = 'Instructor'
-person['skills'].append('HTML')
+person['job_title'] = 'Instructor' # Adds a new key-value pair to the dictionary.
+# Use append() to add an item to an existing list inside a dictionary.
+person['skills'].append('HTML') # Adds 'HTML' to the existing skills list.
 print(person)
 ```
 
