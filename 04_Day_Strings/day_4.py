@@ -74,7 +74,8 @@ print(last_three)   # hon
 
 # Skipping character while splitting Python strings
 language = 'Python'
-pto = language[0:6:2]
+pto = language[0:6:2]   # [start:stop:step]
+# Start at index 0, stop before index 6, and skip every 2nd character.
 print(pto)  # pto
 
 # Escape sequence
@@ -135,8 +136,8 @@ print(result)  # The area of circle with 10 is 314.0
 
 # index(): Returns the index of substring
 challenge = 'thirty days of python'
-print(challenge.find('y'))  # 5
-print(challenge.find('th'))  # 0
+print(challenge.index('y'))  # 5
+print(challenge.index('th'))  # 0
 
 # isalnum(): Checks alphanumeric character
 
