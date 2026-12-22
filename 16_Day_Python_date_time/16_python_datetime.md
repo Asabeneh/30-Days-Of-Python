@@ -50,12 +50,12 @@ day = now.day                   # 8
 month = now.month               # 7
 year = now.year                 # 2021
 hour = now.hour                 # 7
-minute = now.minute             # 38
+minute = now.minute             # 34
 second = now.second
 timestamp = now.timestamp()
 print(day, month, year, hour, minute)
 print('timestamp', timestamp)
-print(f'{day}/{month}/{year}, {hour}:{minute}')  # 8/7/2021, 7:38
+print(f'{day}/{month}/{year}, {hour}:{minute}')  # 8/7/2021, 7:34
 ```
 
 Timestamp or Unix timestamp is the number of seconds elapsed from 1st of January 1970 UTC.
@@ -86,17 +86,17 @@ now = datetime.now()
 t = now.strftime("%H:%M:%S")
 print("time:", t)           # time: 18:21:40
 time_one = now.strftime("%m/%d/%Y, %H:%M:%S")
-# mm/dd/YY H:M:S format
+# mm/dd/YYYY, H:M:S format
 print("time one:", time_one)        # time one: 06/28/2022, 18:21:40
 time_two = now.strftime("%d/%m/%Y, %H:%M:%S")
-# dd/mm/YY H:M:S format
+# dd/mm/YYYY, H:M:S format
 print("time two:", time_two)        # time two: 28/06/2022, 18:21:40
 ```
 
 ```sh
-time: 01:05:01
-time one: 12/05/2019, 01:05:01
-time two: 05/12/2019, 01:05:01
+time: 18:21:40
+time one: 06/28/2022, 18:21:40
+time two: 28/06/2022, 18:21:40
 ```
 
 Here are all the _strftime_ symbols we use to format time. An example of all the formats for this module.
@@ -170,7 +170,7 @@ print('Time left for new year: ', time_left_for_newyear)  # Time left for new ye
 t1 = datetime(year = 2019, month = 12, day = 5, hour = 0, minute = 59, second = 0)
 t2 = datetime(year = 2020, month = 1, day = 1, hour = 0, minute = 0, second = 0)
 diff = t2 - t1
-print('Time left for new year:', diff) # Time left for new year: 26 days, 23: 01: 00
+print('Time left for new year:', diff) # Time left for new year: 26 days, 23:01:00
 ```
 
 ### Difference Between Two Points in Time Using *timedelta*
@@ -184,9 +184,7 @@ print("t3 =", t3)
 ```
 
 ```sh
-    date_string = 5 December, 2019
-    date_object = 2019-12-05 00:00:00
-    t3 = 86 days, 22:56:50
+t3 = 86 days, 22:56:50
 ```
 
 🌕 You are an extraordinary. You are 16 steps a head to your way to greatness. Now do some exercises for your brain and muscles.
