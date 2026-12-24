@@ -782,7 +782,8 @@ for l in lst:
     print(l)
 ```
 
-```sh 0
+```sh 
+    0
     2
     4
     6
