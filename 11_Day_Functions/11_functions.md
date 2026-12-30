@@ -469,7 +469,7 @@ print(sum_of_numbers(100)) # 5050
 
 ### Exercises: Level 2
 
-1. Declare a function named evens_and_odds . It takes a positive integer as parameter and it counts number of evens and odds in the number.
+1. Declare a function named `evens_and_odds` that takes a positive integer `n`. Count the even and odd numbers from 0 through `n`, including both endpoints. Remember that 0 is even.
 
 ```py
     print(evens_and_odds(100))
