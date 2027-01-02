@@ -492,21 +492,24 @@ print(first_two_rows_and_columns)
 
 ### How to reverse the rows and the whole array?
 
+A step of `-1` along the first axis reverses the order of the rows and keeps the values in each row in their original order.
+
 ```py
-two_dimension_array[::]
+two_dimension_array[::-1]
 ```
 
 ```sh
-    array([[1, 2, 3],
+    array([[7, 8, 9],
            [4, 5, 6],
-           [7, 8, 9]])
+           [1, 2, 3]])
 ```
 
 ### Reverse the row and column positions
 
+Use a step of `-1` on both axes to reverse the columns as well.
+
 ```py
-    two_dimension_array = np.array([[1,2,3],[4,5,6], [7,8,9]])
-    two_dimension_array[::-1,::-1]
+two_dimension_array[::-1, ::-1]
 ```
 
 ```sh
